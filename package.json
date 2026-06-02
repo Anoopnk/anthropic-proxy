@@ -1,0 +1,16 @@
+{
+  "name": "anthropic-proxy",
+  "version": "1.0.0",
+  "description": "Lightweight, zero-dependency proxy mediating between Claude Code (Anthropic Messages API) and any OpenAI-compatible endpoint.",
+  "type": "module",
+  "bin": {
+    "anthropic-proxy": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
